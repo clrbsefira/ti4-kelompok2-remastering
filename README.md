@@ -1,6 +1,3 @@
-# remastering-ubuntu-macos
-Skrip dan konfigurasi remastering sistem operasi Linux Ubuntu dengan tema MacOS.
-
 # Remastering Ubuntu 26.04.1 Bertema macOS
 
 Kumpulan command berurutan untuk mengubah tampilan Ubuntu 26.04.1 (GNOME) menjadi bertema macOS, lalu mengemasnya menjadi ISO dengan Cubic. Disusun dari laporan Tugas Akhir Sistem Operasi Kelompok 2, Teknik Informatika, Universitas Negeri Semarang.
